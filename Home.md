@@ -6,27 +6,33 @@ Honors Chemistry    Joseph Caporale, Levi Souder
 
 Title: Specific Heat Lab
 
-Purpose: To determine the identity of an unknown metal based upon experimental results investigating specific heat, density, and qualitative properties. 
+Purpose: 
+------------
+To determine the identity of an unknown metal based upon experimental results investigating specific heat, density, and qualitative properties. 
 
-Materials: Two Styrofoam cups, one centigrade thermometer, 250 ml distilled water, one graduated cylinder, one hot plate, one unknown metal, tongs, balance
+Materials: 
+-------------
+Two Styrofoam cups, one centigrade thermometer, 250 ml distilled water, one graduated cylinder, one hot plate, one unknown metal, tongs, balance
 
-Procedure: 01. Construct calorimeter by fitting two cups together … bottom/lid 
+Procedure:
+--------------
+           01. Construct calorimeter by fitting two cups together … bottom/lid 
 
-                     02. Carefully create minimal hole in top of calorimeter with thermometer and insert thermometer... record qualitative observations 
+           02. Carefully create minimal hole in top of calorimeter with thermometer and insert thermometer... record qualitative observations 
 
-                     03. Use cylinder to measure 190 ml of DI water for calorimeter, then fill and record quantitative/qualitative observations
+           03. Use cylinder to measure 190 ml of DI water for calorimeter, then fill and record quantitative/qualitative observations
 
-                     04. Heat metal in container of water on hot plate, record highest temperature
+           04. Heat metal in container of water on hot plate, record highest temperature
 
-                     05. Quickly transfer metal, using tongs, to calorimeter and promptly cover… record qualitative observations
+           05. Quickly transfer metal, using tongs, to calorimeter and promptly cover… record qualitative observations
 
-                     06. Immediately observe temperature changes in calorimeter, record peak
+           06. Immediately observe temperature changes in calorimeter, record peak
 
-                     07. Remove and dry metal, determine its volume in graduated cylinder, and its mass on the balance… once again record all observations 
+           07. Remove and dry metal, determine its volume in graduated cylinder, and its mass on the balance… once again record all observations 
 
-                     08. Clean and return all equipment 
+           08. Clean and return all equipment 
 
-                     09. Perform specific heat and density calculations on data (calculate percent error if provided with true values), write logical discussion and conclusion based on procedure, data, observations, and calculations
+           09. Perform specific heat and density calculations on data (calculate percent error if provided with true values), write logical discussion and conclusion based on procedure, data, observations, and calculations
 
 Data: The temperature of 190 ml distilled water that was put in the calorimeter was 21.7 °C. After putting in a 49.6 gram, 6 ml, 98 °C piece of metal into the water, the temperature of the water rose to 23.8 °C. 
 
